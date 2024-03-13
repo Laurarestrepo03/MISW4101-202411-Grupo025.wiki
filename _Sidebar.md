@@ -1,5 +1,3 @@
-[Home](https://github.com/Laurarestrepo03/MISW4101-202411/wiki)
------------
 #### Modelo conceptual
 * [Modelo conceptual](Modelo-conceptual)
 -----------
