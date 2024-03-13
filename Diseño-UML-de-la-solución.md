@@ -1,0 +1,1 @@
+<img alt="uml-solucion" src="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/326f8a82-7ef7-47b2-8d62-95228b3792bc">
