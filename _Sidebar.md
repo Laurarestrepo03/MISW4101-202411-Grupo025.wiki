@@ -11,3 +11,6 @@
 * [Semana 5](Flujo-de-trabajo-semana-5)
 * [Semana 6](Flujo-de-trabajo-semana-6)
 * [Semana 7](Flujo-de-trabajo-semana-7)
+-----------
+#### Cierre
+* [Cierre del proyecto](Cierre-del-proyecto)
