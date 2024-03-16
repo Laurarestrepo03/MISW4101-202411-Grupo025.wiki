@@ -14,6 +14,6 @@ El video de demostración de la aplicación puede ser visto dando click a la ima
 
 Finalmente, esta es la retrospectiva: <br>
 
-<a href="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/71068d89-387a-4ecb-a42b-597703d24bfe"> <img width="800" alt="retrospectiva-daki" src="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/71068d89-387a-4ecb-a42b-597703d24bfe7"> </a> <br>
+<a href="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/794d5f8c-4ecc-416a-a7d7-082ada851fab"> <img width="800" alt="retrospectiva-daki" src="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/794d5f8c-4ecc-416a-a7d7-082ada851fab"> </a> <br>
 
 Asimismo, el tablero original puede ser visto en [este enlace](https://miro.com/app/board/uXjVNgXSo0s=/?share_link_id=829548123758).
