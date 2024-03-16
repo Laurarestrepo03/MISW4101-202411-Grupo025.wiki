@@ -2,7 +2,7 @@
 
 La presentación puede ser vista dando click a la imagen: <br>
 
-<a href="https://uniandes-my.sharepoint.com/:b:/g/personal/l_restrepop_uniandes_edu_co/EbHUVbAQVIRFrf4E681jgvsBwEOPja5ceNBOFJnuX3Jong?e=286l2Q" > <img width="400" alt="presentacion-grupo-25" src="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/7133d85c-4726-4dee-8706-52cca5366773"> </a> <br>
+<a href="https://uniandes-my.sharepoint.com/:b:/g/personal/l_restrepop_uniandes_edu_co/EbHUVbAQVIRFrf4E681jgvsBwEOPja5ceNBOFJnuX3Jong?e=286l2Q"> <img width="400" alt="presentacion-grupo-25" src="https://github.com/Laurarestrepo03/MISW4101-202411/assets/69609680/7133d85c-4726-4dee-8706-52cca5366773"> </a> <br>
 
 ## Demostración
 
